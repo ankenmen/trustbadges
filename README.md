@@ -1,0 +1,2 @@
+# trustbadges
+trustbadges
